@@ -8,7 +8,7 @@
   "repository": "https://github.com/gurinovichroman/signalsflows-claude-plugin",
   "license": "MIT",
   "keywords": ["reddit", "quora", "leads", "community", "feed", "marketing", "sales"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://signalsflows.com/connect",
   "supportUrl": "https://signalsflows.com/connect#support",
   "privacyPolicyUrl": "https://signalsflows.com/privacy",
