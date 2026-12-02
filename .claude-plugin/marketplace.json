@@ -1,0 +1,13 @@
+{
+  "name": "signalsflows",
+  "description": "The SignalsFlows plugin: posts on Reddit, Quora, X and Facebook whose authors need your product.",
+  "owner": { "name": "SignalsFlows", "email": "support@signalsflows.com" },
+  "plugins": [
+    {
+      "name": "signalsflows",
+      "source": "./",
+      "description": "Read and tune your SignalsFlows feeds and write replies with Claude.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "signalsflows": {
+      "type": "http",
+      "url": "https://signalsflows.com/mcp"
+    }
+  }
+}
