@@ -1,12 +1,12 @@
 {
   "name": "signalsflows",
-  "description": "The SignalsFlows plugin: posts on Reddit, Quora, X and Facebook whose authors need your product.",
+  "description": "The SignalsFlows plugin: a workspace for finding customers in conversations on Reddit, Quora, X and Facebook.",
   "owner": { "name": "SignalsFlows", "email": "support@signalsflows.com" },
   "plugins": [
     {
       "name": "signalsflows",
       "source": "./",
-      "description": "Read and tune your SignalsFlows feeds and write replies with Claude.",
+      "description": "Find the conversations where your product helps, write replies with Claude and tune what each project looks for.",
       "category": "productivity"
     }
   ]

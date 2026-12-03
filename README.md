@@ -1,14 +1,14 @@
 # SignalsFlows plugin for Claude
 
-SignalsFlows monitors subreddits, Quora topics, X communities and public Facebook groups and picks the posts whose authors have a need your product meets. It picks them by meaning, not by keywords: an AI classifier reads each candidate post and keeps it only if its author asks for help with that need, looks for a tool or struggles with the problem.
+SignalsFlows is a workspace for finding customers in online conversations. For each of your products it keeps a project: a few theses, each one need your product meets, and a feed of conversations on Reddit, Quora, X and Facebook where someone has that need right now. An AI classifier scores each conversation by meaning, not by keywords, and labels what its author wants: a recommendation, an alternative, help with a problem. You decide which ones to answer, mark the rest, and write a helpful reply that you post yourself.
 
-This plugin connects Claude to your SignalsFlows account. With it, Claude can:
+This plugin brings that workspace into Claude. With it, Claude can:
 
-- read the feed of your projects, filtered by project, need, site, the author's intent, score and age;
-- open a post whole, with the rules of its subreddit, community or group and your project's reply profile, and write a reply with you;
-- mark posts as not a fit (with a reason), answered or skipped;
-- tune what each project looks for: add and change its theses, try a new text on past posts before saving it, and see what each thesis brings;
-- show where a feed comes from, and add or remove the subreddits, Quora topics, X communities and Facebook groups on your list.
+- find the conversations worth answering, by project, need, site, the author's intent, score and age;
+- open one with everything a good reply needs: the post, its thread, the rules of its community and your project's reply profile, and write the reply with you;
+- mark conversations as not a fit (with a reason), answered or skipped;
+- tune what each project looks for: add and change its theses, try a new text on past conversations before saving it, and see what each thesis brings;
+- show which communities a feed comes from, and add or remove the subreddits, Quora topics, X communities and Facebook groups on your list.
 
 SignalsFlows only reads those sites. It never posts, comments or votes there: you post your replies yourself, from your own account.
 

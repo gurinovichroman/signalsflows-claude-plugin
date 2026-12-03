@@ -1,8 +1,8 @@
 {
   "name": "signalsflows",
   "displayName": "SignalsFlows",
-  "version": "1.0.0",
-  "description": "Read and tune the SignalsFlows feeds of your projects: posts on Reddit, Quora, X and Facebook whose authors have a need your product meets, picked by meaning, not by keywords. Write replies with Claude and post them yourself.",
+  "version": "1.0.1",
+  "description": "Your SignalsFlows workspace for finding customers: projects, the needs each product meets, a feed of conversations on Reddit, Quora, X and Facebook scored by an AI classifier, your marks and replies. Claude helps pick who to answer and write a reply you post yourself.",
   "author": { "name": "SignalsFlows", "email": "support@signalsflows.com", "url": "https://signalsflows.com" },
   "homepage": "https://signalsflows.com/connect",
   "repository": "https://github.com/gurinovichroman/signalsflows-claude-plugin",
